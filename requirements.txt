@@ -1,0 +1,10 @@
+jupyterlab
+ipykernel
+numpy
+pandas
+matplotlib
+librosa>=0.10
+soundfile
+scikit-learn==1.8.0
+joblib
+gradio>=5,<7

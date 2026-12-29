@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the notebook or its results."
+type: software
+title: "Environmental Sound Recognition with MFCCs and Support Vector Machines"
+authors:
+  - given-names: "Mohammadali"
+    family-names: "Lotfikooshali"
+keywords:
+  - environmental sound recognition
+  - ESC-50
+  - MFCC
+  - support vector machine
+  - Gradio

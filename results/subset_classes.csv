@@ -1,0 +1,9 @@
+class,precision,recall,f1_score,support
+car_horn,0.60,0.75,0.67,8
+dog,0.86,0.75,0.80,8
+door_wood_knock,0.73,1.00,0.84,8
+glass_breaking,1.00,1.00,1.00,8
+helicopter,0.60,0.38,0.46,8
+keyboard_typing,1.00,0.88,0.93,8
+rain,0.89,1.00,0.94,8
+siren,0.71,0.62,0.67,8

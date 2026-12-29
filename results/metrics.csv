@@ -1,0 +1,4 @@
+experiment,classes,features,training_folds,test_fold,test_samples,correct,accuracy,weighted_precision,weighted_recall,weighted_f1
+baseline,50,44,1-4,5,400,192,0.4800,0.4863,0.4800,0.4607
+tuned,50,170,1-4,5,400,239,0.5975,0.6144,0.5975,0.5781
+subset,8,44,1-4,5,64,51,0.796875,0.80,0.80,0.79
